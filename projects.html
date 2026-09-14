@@ -1,38 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>bkd Projects</title>
+<title>bkd Homepage</title>
 <script src="head.js"></script>
+<script src="navbar.js"></script>
 <head-template></head-template>
 </head>
-<body>
-<nav>
-    <ul class="nav_ul">
-        <li><a href="/index.html">Home</a></li>
-        <li><a href="/projects.html">Projects</a></li>
-        <li><a href="/contact.html">Contact Me</a></li>
-        <li><a href="/css_test.html">CSS Test Page</a></li>
-    </ul>
-</nav>
 
-<h1>Top Projects:</h1>
-<a href="https://bmsg.bkd.lol/"><div class="widget">
-    
-    <h1><span class="material-symbols-outlined">encrypted</span> bmsg: Your simple message encryption application</h1>
-    <p>bmsg is a message encryption and decryption application that uses RSA and Python.</p>
+<style>
+h1, p {
+padding-left: 15px;
+margin: 0px;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 500px;  /* Locks every row to the exact same overall width */
+  margin: 0 auto; /* Centers the 500px row container on the page */
+}
+
+/* Force the text box to fill remaining space and left-align */
+.centered > div:last-child {
+  flex: 1;
+  text-align: left;
+}
+
+.status-indicator-active,
+.status-indicator-dormant,
+.status-indicator-inactive {
+    display: inline-block;
+    padding: 3px 10px;
+    font: 0.5em "Patrick Hand";
+    border: solid 1px;
+    border-radius: 999em;
+    margin-left: 5px;
+}
+.status-indicator-active {
+    background-color: #00aa00;
+    color: #ffffff;
+}
+
+.status-indicator-dormant {
+    background-color: #b5b55a;
+    color: #ffffff;
+}
+
+.status-indicator-inactive {
+    background-color: #707070;
+    color: #ffffff;
+}
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/jdenticon@3.3.0/dist/jdenticon.min.js" async
+        integrity="sha384-LfouGM03m83ArVtne1JPk926e3SGD0Tz8XHtW2OKGsgeBU/UfR0Fa8eX+UlwSSAZ"
+        crossorigin="anonymous">
+</script>
+
+<body>
+
+<div class="parallax">
+
+<nav-template></nav-template>
+
+<div class="centered">
+<h1>List of Services & Projects</h1>
+</div>
+
+<div class="centered">
+<a href="https://social.bakedb.xyz"><div class="widget"><img src="images/paw-logo-colored.png" width="50" height="50">
 </div></a>
-<a href="https://ltg.bkd.lol/"><div class="widget">
-    <h1><img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Tux_Mono.svg" height="24" width="24"> Linux Transition Guide</h1>
-    <p>An easy-to-follow guide on how to switch to Linux, covering everything you need to get started.</p>
+<div>
+<h1>BeanNet <p class="status-indicator-active">Active</p></h1>
+<p>An Akkoma-based Fediverse microblogging social network similar to Twitter.</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://bakedb.xyz/"><div class="widget"><img src="https://bakedb.xyz/_next/image?url=%2Fimages%2Ffrontpage.png&w=1200&q=75" width="50" height="50">
 </div></a>
-<!-- <a href="https://isl.bkd.lol/"><div class="widget">
-    <h1><span class="material-symbols-outlined">license</span> The Integrity Source License</h1>
-    <p>The ISL is a license that affirms the right to repair, the freedom to modify and redistribute, and the obligation to preserve openness and integrity.</p>
-</div></a> -->
-<a href="https://bkd.lol/"><div class="widget">
-    <h1><span class="material-symbols-outlined">commit</span> This website!</h1>
-    <p>Self-descriptive.</p>
+<div>
+<h1>osu!Beans <p class="status-indicator-active">Active</p></h1>
+<p>An osu! private server.</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://bmsg.bkd.lol/"><div class="widget"><svg width="50" height="50" data-jdenticon-value="bmsg"></svg>
 </div></a>
+<div>
+<h1>bmsg <p class="status-indicator-active">Active</p></h1>
+<p>A message encryption/decryption application written in Python using RSA-1024 (faster) or RSA-2048 (more secure).</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://owos.bkd.lol/"><div class="widget"><img src="https://owos.bkd.lol/img/owos-logo.png" width="50" height="50">
+</div></a>
+<div>
+<h1>owOS <p class="status-indicator-active">Active</p></h1>
+<p>A fully functional Linux operating system compiled with Buildroot.</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://modrinth.com/plugin/deathcountplugin"><div class="widget"><img src="https://cdn.modrinth.com/data/mv1jVR6K/877b857d7511d57cbbfab442a752af689ebdf9fc_96.webp" width="50" height="50">
+</div></a>
+<div>
+<h1>Deathcount <p class="status-indicator-dormant">Dormant</p></h1>
+<p>A Minecraft Paper plugin that counts the amount of deaths that each player has, and announces it once they die again.</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://github.com/bakedb/tetris-but-worse"><div class="widget"><img src="https://images.icon-icons.com/54/PNG/256/games_tetris_10814.png" width="50" height="50">
+</div></a>
+<div>
+<h1>Tetris But Worse <p class="status-indicator-inactive">Inactive</p></h1>
+<p>A version of Tetris made in Java using Swing for the GUI. My first full Java project!</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://github.com/bakedb/respect-o-meter"><div class="widget"><svg width="50" height="50" data-jdenticon-value="respect-o-meter"></svg>
+</div></a>
+<div>
+<h1>Respect-o-Meter <p class="status-indicator-inactive">Inactive</p></h1>
+<p>A silly Python script that I wrote in late October 2025 that "evaluates" your respect level based on your device and operating system.</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://github.com/bakedb/terminal-startup"><div class="widget"><svg width="50" height="50" data-jdenticon-value="terminal-startup"></svg>
+</div></a>
+<div>
+<h1>Terminal Startup <p class="status-indicator-inactive">Inactive</p></h1>
+<p>A customizable Python script that you can put in your .bashrc file (or the equivalent for your shell).</p>
+</div>
+</div>
+
+<div class="centered">
+<a href="https://github.com/bakedb/osu-rank-fetcher"><div class="widget"><svg width="50" height="50" data-jdenticon-value="osu-rank-fetcher"></svg>
+</div></a>
+<div>
+<h1>osu! Rank Fetcher <p class="status-indicator-inactive">Inactive</p></h1>
+<p>A simple script that fetches your osu! rank and displays it in a nice little GUI window.</p>
+</div>
+</div>
+
+
+<div class="centered">
+<img src="https://xenia-images.efi.pages.gay/extinct2.png" width="250">
+</div>
+
+</div>
 
 </body>
 </html>
