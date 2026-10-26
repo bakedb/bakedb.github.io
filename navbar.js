@@ -6,6 +6,7 @@ class NavTemplate extends HTMLElement {
           <li><a href="/index.html">Home</a></li>
           <li><a href="/projects.html">Projects</a></li>
           <li><a href="/contact.html">Contact Me</a></li>
+          <li><a href="/support.html">Support</a></li>
           <li><a href="/css_test.html">CSS Test Page</a></li>
         </ul>
       </nav>
