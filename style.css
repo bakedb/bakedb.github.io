@@ -22,9 +22,9 @@ h1, p {
     vertical-align: top;
 }
 .labs-widget {
-    color: red;
-    background-color: #4a4a4a;
-    border: 10px inset #095376;
+    color: #fff6ff;
+    background-color: #cafff0;
+    border: 10px inset #925993;
     padding: 15px;
     margin: 5px 0;
     border-radius: 15px;
